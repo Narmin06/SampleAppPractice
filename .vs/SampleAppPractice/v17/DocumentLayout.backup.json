@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|c:\\users\\alish_lk99\\desktop\\sampleapppractice\\sampleapppractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|solutionrelative:sampleapppractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|c:\\users\\alish_lk99\\desktop\\sampleapppractice\\sampleapppractice\\models\\smtpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|solutionrelative:sampleapppractice\\models\\smtpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|c:\\users\\alish_lk99\\desktop\\sampleapppractice\\sampleapppractice\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|solutionrelative:sampleapppractice\\models\\smtpsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|c:\\users\\alish_lk99\\desktop\\sampleapppractice\\sampleapppractice\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|solutionrelative:sampleapppractice\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|c:\\users\\alish_lk99\\desktop\\sampleapppractice\\sampleapppractice\\models\\messanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|solutionrelative:sampleapppractice\\models\\messanger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|c:\\users\\alish_lk99\\desktop\\sampleapppractice\\sampleapppractice\\models\\ismtpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8853FF6E-B61E-4870-B93C-A25782E8551C}|SampleAppPractice\\SampleAppPractice.csproj|solutionrelative:sampleapppractice\\models\\ismtpclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Program.cs",
+              "RelativeDocumentMoniker": "SampleAppPractice\\Program.cs",
+              "ToolTip": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Program.cs",
+              "RelativeToolTip": "SampleAppPractice\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:49:06.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SmtpSettings.cs",
+              "DocumentMoniker": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\SmtpSettings.cs",
+              "RelativeDocumentMoniker": "SampleAppPractice\\Models\\SmtpSettings.cs",
+              "ToolTip": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\SmtpSettings.cs",
+              "RelativeToolTip": "SampleAppPractice\\Models\\SmtpSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:50:54.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ISmtpClient.cs",
+              "DocumentMoniker": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\ISmtpClient.cs",
+              "RelativeDocumentMoniker": "SampleAppPractice\\Models\\ISmtpClient.cs",
+              "ToolTip": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\ISmtpClient.cs",
+              "RelativeToolTip": "SampleAppPractice\\Models\\ISmtpClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:47:56.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SampleAppPractice\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SampleAppPractice\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:47:29.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SmtpClient.cs",
+              "DocumentMoniker": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\SmtpClient.cs",
+              "RelativeDocumentMoniker": "SampleAppPractice\\Models\\SmtpClient.cs",
+              "ToolTip": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\SmtpClient.cs",
+              "RelativeToolTip": "SampleAppPractice\\Models\\SmtpClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:47:12.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Messanger.cs",
+              "DocumentMoniker": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\Messanger.cs",
+              "RelativeDocumentMoniker": "SampleAppPractice\\Models\\Messanger.cs",
+              "ToolTip": "C:\\Users\\Alish_lk99\\Desktop\\SampleAppPractice\\SampleAppPractice\\Models\\Messanger.cs",
+              "RelativeToolTip": "SampleAppPractice\\Models\\Messanger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2023-02-13T15:15:18.514Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
